@@ -65,10 +65,10 @@ export const QuizScreen = ({ go }: Props) => {
           </div>
         </div>
         <div className="px-6 pb-10 space-y-2">
-          <button onClick={() => { setIdx(0); setScore(0); setDone(false); setRevealed(false); setSelected(null); setFilled(""); }} className="w-full h-13 py-3.5 rounded-2xl gradient-primary text-primary-foreground font-semibold shadow-elevated tap">
+          <button onClick={() => { setIdx(0); setScore(0); setDone(false); setRevealed(false); setSelected(null); setFilled(""); }} className="w-full h-14 rounded-2xl gradient-primary text-primary-foreground font-semibold shadow-elevated tap">
             Retry quiz
           </button>
-          <button onClick={() => go("decks")} className="w-full h-13 py-3.5 rounded-2xl bg-secondary font-semibold tap">
+          <button onClick={() => go("decks")} className="w-full h-14 rounded-2xl bg-secondary font-semibold tap">
             Back to study
           </button>
         </div>
@@ -150,7 +150,7 @@ export const QuizScreen = ({ go }: Props) => {
         <button
           onClick={submit}
           disabled={!canSubmit}
-          className="w-full h-13 py-3.5 rounded-2xl gradient-primary text-primary-foreground font-semibold shadow-elevated tap disabled:opacity-40"
+          className="w-full h-14 rounded-2xl gradient-primary text-primary-foreground font-semibold shadow-elevated tap disabled:opacity-40"
         >
           {revealed ? (idx === sampleQuestions.length - 1 ? "Finish quiz" : "Next question") : "Check answer"}
         </button>
